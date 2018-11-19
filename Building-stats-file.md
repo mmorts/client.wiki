@@ -1,0 +1,1 @@
+Building stats file describes the game statistics of a building for a civilization.
