@@ -1,0 +1,1 @@
+Unit spec file contains game statistics and information of a unit for a single civilization.
